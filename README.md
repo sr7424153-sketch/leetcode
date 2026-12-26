@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/sr7424153-sketch/leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/sr7424153-sketch/leetcode/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/sr7424153-sketch/leetcode/tree/master/0283-move-zeroes) |
+| [0977-squares-of-a-sorted-array](https://github.com/sr7424153-sketch/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1499-max-value-of-equation](https://github.com/sr7424153-sketch/leetcode/tree/master/1499-max-value-of-equation) |
 | [1732-find-the-highest-altitude](https://github.com/sr7424153-sketch/leetcode/tree/master/1732-find-the-highest-altitude) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/sr7424153-sketch/leetcode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/sr7424153-sketch/leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/sr7424153-sketch/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0283-move-zeroes](https://github.com/sr7424153-sketch/leetcode/tree/master/0283-move-zeroes) |
+| [0977-squares-of-a-sorted-array](https://github.com/sr7424153-sketch/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [2460-apply-operations-to-an-array](https://github.com/sr7424153-sketch/leetcode/tree/master/2460-apply-operations-to-an-array) |
 ## String
 |  |
@@ -63,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/sr7424153-sketch/leetcode/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/sr7424153-sketch/leetcode/tree/master/0088-merge-sorted-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/sr7424153-sketch/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## Recursion
 |  |
 | ------- |
