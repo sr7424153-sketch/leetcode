@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/sr7424153-sketch/leetcode/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/sr7424153-sketch/leetcode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/sr7424153-sketch/leetcode/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sr7424153-sketch/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/sr7424153-sketch/leetcode/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sr7424153-sketch/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/sr7424153-sketch/leetcode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/sr7424153-sketch/leetcode/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sr7424153-sketch/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/sr7424153-sketch/leetcode/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/sr7424153-sketch/leetcode/tree/master/0042-trapping-rain-water) |
@@ -64,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/sr7424153-sketch/leetcode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/sr7424153-sketch/leetcode/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/sr7424153-sketch/leetcode/tree/master/0088-merge-sorted-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/sr7424153-sketch/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## Recursion
